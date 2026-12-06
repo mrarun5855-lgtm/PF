@@ -15,7 +15,7 @@ a { color: #337ab7; text-decoration: none; }
   box-shadow: 0 1px 3px rgba(0,0,0,.118);
 }
 .header-logo { position: absolute; left: 32px; top: 8px; width: 70px; height: 70px; }
-.brand { position: absolute; left: 129px; top: 38px; }
+.brand { position: absolute; left: 129px; top: 36px; }
 .header-text { font-size: max(10px, 1.4vw); font-weight: bold; color: #0a54ae; line-height: 28px; white-space: nowrap; text-transform: none; }
 .header-sub-text { font-size: max(8px, 0.9vw); font-weight: bold; color: #ff6a00; line-height: 28px; white-space: nowrap; text-transform: uppercase; }
 .header-text { text-transform: uppercase; }
