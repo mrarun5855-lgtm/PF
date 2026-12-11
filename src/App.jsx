@@ -65,11 +65,12 @@ export default function App() {
     setLoading(true); // blockUI-style loader
     setTimeout(() => {
       const captchaOk = captcha.toUpperCase() === captchaText;
-      setResult(!captchaOk ? 'badcaptcha' : trrn === VALID_TRRN ? 'found' : 'notfound');
-      if (captchaOk) {
+      const ok = !captchaOk ? 'badcaptcha' : trrn === VALID_TRRN ? 'found' : 'notfound';
+      setResult(ok);
+      if (ok !== 'found') {
       setCaptcha('');
       refresh();
-      }
+    }
       setLoading(false);
     }, 900);
   };
