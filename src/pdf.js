@@ -89,5 +89,8 @@ export async function downloadReceiptPdf(r) {
 
   doc.text('Page 1 of 1', 543.34, 805.53 + B, { align: 'right' });
 
-  doc.save(`Payment_Confirmation_${r.trrn}.pdf`);
+  // doc.save(`Payment_Confirmation_${r.trrn}.pdf`);
+  const blobUrl = doc.output('bloburl');
+  const win = window.open(blobUrl);
+  win.onload = () => win.print();
 }

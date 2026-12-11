@@ -66,8 +66,10 @@ export default function App() {
     setTimeout(() => {
       const captchaOk = captcha.toUpperCase() === captchaText;
       setResult(!captchaOk ? 'badcaptcha' : trrn === VALID_TRRN ? 'found' : 'notfound');
+      if (captchaOk) {
       setCaptcha('');
       refresh();
+      }
       setLoading(false);
     }, 900);
   };
